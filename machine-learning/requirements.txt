@@ -1,0 +1,8 @@
+pymysql
+pandas
+python-dotenv
+scikit-learn
+matplotlib
+flask
+flask-cors
+networkx

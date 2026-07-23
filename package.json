@@ -1,0 +1,29 @@
+{
+  "name": "gemini-tts",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "thumbnail": "node src/features/create-thumbnail/generateThumbnail.js",
+    "video": "node src/features/create-video/generateVideo.js",
+    "render-server": "node render-server.js",
+    "ml-server": "./machine-learning/venv/bin/python machine-learning/server.py",
+    "php-server": "php -c server/php.ini -S localhost:8000 -t server",
+    "start": "bash scripts/dev-all.sh"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "openai": "^6.47.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "puppeteer": "^23.11.1",
+    "vite": "^6.0.5"
+  }
+}
